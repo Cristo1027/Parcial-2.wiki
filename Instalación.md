@@ -2,7 +2,7 @@ Para instalar y ejecutar el proyecto, sigue estos pasos:
 
 Clona el repositorio:
 
-git clone https://github.com/tu_usuario/nombre_del_repositorio.git
+git clone https://github.com/Cristo1027/Parcial-2.git
 cd nombre_del_repositorio
 
 Compila el código: Asegúrate de tener un compilador de C++ instalado. Puedes usar g++ para compilar el proyecto:

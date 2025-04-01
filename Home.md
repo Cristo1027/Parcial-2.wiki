@@ -6,6 +6,6 @@ Tabla de Contenidos:
 
 1. [[Instalación]]
 2. [[Estructura del Codigo]]
-3. [[Contribucciones]]
+3. [[Contribuciones]]
 
 

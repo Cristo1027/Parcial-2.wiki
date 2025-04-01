@@ -11,7 +11,9 @@ g++ -o juego main.cpp carta.cpp jugador.cpp mazo.cpp tablero.cpp
 
 Ejecuta el juego:
 
-./juego
+./juego //para Mac y Linux
+
+juego.exe //para Windows
 
 Uso:
 
